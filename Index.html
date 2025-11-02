@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Listing Page | Appscrip Task</title>
+    <meta
+      name="description"
+      content="Browse our latest products with filters and search options."
+    />
+    <!-- JSON-LD Schema for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": []
+      }
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+   <header class="site-header">
+  <!-- Top Strip -->
+  <div class="top-strip">
+    <span>Lorem ipsum dolor</span>
+    <span>Lorem ipsum dolor</span>
+    <span>Lorem ipsum dolor</span>
+  </div>
+
+  <!-- Main Navbar -->
+  <div class="navbar">
+    <div class="nav-left">
+      <button class="menu-btn">&#9776;</button>
+      <img src="https://media.istockphoto.com/id/1355944902/vector/letter-e-sign-design-template-modern-colorful-vector-emblem.jpg?s=612x612&w=0&k=20&c=3K1uqqLfUDmeTVSPkZw078_j7TSk5AZ7uF0Ko_PiDtk=" alt="Logo" class="logo" />
+    </div>
+
+    <h1 class="site-title">LOGO</h1>
+
+    <div class="nav-right">
+      <i class="fa-solid fa-magnifying-glass icon search"></i>
+      <i class="fa-regular fa-heart icon heart"></i>
+      <i class="fa-solid fa-bag-shopping icon bag"></i>
+      <i class="fa-regular fa-user icon user"></i>
+      <select class="lang">
+        <option>ENG</option>
+        <option>FR</option>
+        <option>DE</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Desktop Nav Links -->
+  <nav class="main-nav">
+    <a href="#">SHOP</a>
+    <a href="#">SKILLS</a>
+    <a href="#">STORIES</a>
+    <a href="#">ABOUT</a>
+    <a href="#">CONTACT US</a>
+  </nav>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="#">HOME</a> | <span>SHOP</span>
+  </div>
+</header>
+
+
+    <!-- HERO BANNER -->
+    <section class="banner">
+      <h1>Discover Our Products</h1>
+      <p>Discover, explore, and shop the latest trends in market.</p>
+    </section>
+
+    <div class="filter-sort-bar">
+        <div class="left-section">
+            <span class="item-count">1234 ITEMS</span>
+            <div class="hide-filter">
+            <span class="arrow">&#x276E;</span> 
+            <a href="#">HIDE FILTER</a>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <select class="sort-dropdown">
+            <option selected>RECOMMENDED</option>
+            <option>PRICE: LOW TO HIGH</option>
+            <option>PRICE: HIGH TO LOW</option>
+            <option>NEWEST FIRST</option>
+            </select>
+        </div>
+    </div>
+
+
+    <main class="content">
+      <!-- FILTER SIDEBAR -->
+      <div class="filter-sidebar">
+  <div class="filter-section">
+    <label><input type="checkbox" /> CUSTOMIZABLE</label>
+  </div>
+
+  <div class="filter-group">
+    <details open>
+      <summary>IDEAL FOR</summary>
+      <div class="filter-options">
+        <a href="#" class="unselect">Unselect all</a>
+        <label><input type="checkbox" /> Men</label>
+        <label><input type="checkbox" /> Women</label>
+        <label><input type="checkbox" /> Baby & Kids</label>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>OCCASION</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>WORK</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>FABRIC</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>SEGMENT</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>SUITABLE FOR</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>RAW MATERIALS</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="filter-group">
+    <details>
+      <summary>PATTERN</summary>
+      <div class="filter-options">
+        <p>All</p>
+      </div>
+    </details>
+  </div>
+</div>
+
+
+      <!-- PRODUCT GRID -->
+      <section class="product-grid">
+        <div class="product-card">
+            <p class="tag">NEW PRODUCT</p>
+            <div class="product-image">
+                <img src="https://tiimg.tistatic.com/fp/1/007/958/comfortable-strong-easy-to-handle-super-design-plain-brown-leather-bag-for-ladies-405.jpg" alt="Gray Leather Bag"/>
+            </div>
+            <div class="product-info">
+                <h3>APPXOC MILKYWAY DRESS IN...</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card out-of-stock">
+            <div class="product-image">
+                <img src="https://www.11cart.com/cdn/shop/products/image_0ecd3003-16be-4834-abcc-4961f9ad230b.jpg?v=1672688920" alt="Toy" />
+                <div class="overlay">
+                <span>OUT OF STOCK</span>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h3>Toy</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/300/300/xif0q/shoe/c/g/e/10-white-sneaker-10-0-boizok-white-original-imahgyz2cyyjeyjs.jpeg" alt="White Sneakers"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" alt="Soft Toy"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://kusumhandicrafts.com/wp-content/uploads/2024/02/Leather-Bag-Kusumhandicrafts2.jpg" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/7/d/4/6-195-40-asteroid-black-original-imah7byzffjfevkg.jpeg?q=90" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://storio.in/cdn/shop/files/419j_9HBzFL.jpg?v=1712374499" alt="Product Name" />
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <p class="tag">NEW PRODUCT</p>
+            <div class="product-image">
+                <img src="https://tiimg.tistatic.com/fp/1/007/958/comfortable-strong-easy-to-handle-super-design-plain-brown-leather-bag-for-ladies-405.jpg" alt="Gray Leather Bag"/>
+            </div>
+            <div class="product-info">
+                <h3>APPXOC MILKYWAY DRESS IN...</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/300/300/xif0q/shoe/c/g/e/10-white-sneaker-10-0-boizok-white-original-imahgyz2cyyjeyjs.jpeg" alt="White Sneakers"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" alt="Soft Toy"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://kusumhandicrafts.com/wp-content/uploads/2024/02/Leather-Bag-Kusumhandicrafts2.jpg" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/7/d/4/6-195-40-asteroid-black-original-imah7byzffjfevkg.jpeg?q=90" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://storio.in/cdn/shop/files/419j_9HBzFL.jpg?v=1712374499" alt="Product Name" />
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <p class="tag">NEW PRODUCT</p>
+            <div class="product-image">
+                <img src="https://tiimg.tistatic.com/fp/1/007/958/comfortable-strong-easy-to-handle-super-design-plain-brown-leather-bag-for-ladies-405.jpg" alt="Gray Leather Bag"/>
+            </div>
+            <div class="product-info">
+                <h3>APPXOC MILKYWAY DRESS IN...</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/300/300/xif0q/shoe/c/g/e/10-white-sneaker-10-0-boizok-white-original-imahgyz2cyyjeyjs.jpeg" alt="White Sneakers"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" alt="Soft Toy"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://kusumhandicrafts.com/wp-content/uploads/2024/02/Leather-Bag-Kusumhandicrafts2.jpg" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/7/d/4/6-195-40-asteroid-black-original-imah7byzffjfevkg.jpeg?q=90" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://storio.in/cdn/shop/files/419j_9HBzFL.jpg?v=1712374499" alt="Product Name" />
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://media.istockphoto.com/id/909772478/photo/brown-teddy-bear-isolated-in-front-of-a-white-background.jpg?s=612x612&w=0&k=20&c=F4252bOrMfRTB8kWm2oM2jlb9JXY08tKCaO5G_ms1Uw=" alt="Soft Toy"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://kusumhandicrafts.com/wp-content/uploads/2024/02/Leather-Bag-Kusumhandicrafts2.jpg" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/shoe/7/d/4/6-195-40-asteroid-black-original-imah7byzffjfevkg.jpeg?q=90" alt="Product Name"/>
+            </div>
+            <div class="product-info">
+                <h3>Product Name</h3>
+                <p class="signin-text">
+                <a href="#">Sign in</a> or Create an account to see pricing
+                </p>
+            </div>
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <!-- Add more product cards -->
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+  <div class="footer-top">
+    <div class="newsletter">
+      <h3>BE THE FIRST TO KNOW</h3>
+      <p>Sign up for updates from mettā muse.</p>
+      <div class="subscribe-form">
+        <input type="email" placeholder="Enter your e-mail..." />
+        <button>SUBSCRIBE</button>
+      </div>
+    </div>
+
+    <div class="contact">
+      <h4>CONTACT US</h4>
+      <p>+44 221 133 5380</p>
+      <p>customercare@ecomm.com</p>
+
+      <h4>CURRENCY</h4>
+      <p>
+        <img src="https://flagcdn.com/w20/us.png" alt="US Flag" /> USD
+      </p>
+      <small>
+        Transactions will be completed in Euros and a currency reference is
+        available on hover.
+      </small>
+    </div>
+  </div>
+
+  <hr />
+
+  <div class="footer-links">
+    <div class="footer-col">
+      <h4>mettā muse</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Stories</a></li>
+        <li><a href="#">Artisans</a></li>
+        <li><a href="#">Boutiques</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">EU Compliances Docs</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li><a href="#">Orders & Shipping</a></li>
+        <li><a href="#">Join/Login as a Seller</a></li>
+        <li><a href="#">Payment & Pricing</a></li>
+        <li><a href="#">Return & Refunds</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col follow">
+      <h4>FOLLOW US</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <h4>E-Comm ACCEPTS</h4>
+      <div class="payments">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png" alt="MasterCard" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/American_Express_logo.svg" alt="Amex" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Apple_Pay_logo.svg" alt="Apple Pay" />
+        <img src="https://9to5google.com/wp-content/uploads/2021/05/google-pay-logo.png" alt="GPay" />
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Copyright © 2023 E-Comm. All rights reserved.</p>
+  </div>
+</footer>
+
+  </body>
+</html>
